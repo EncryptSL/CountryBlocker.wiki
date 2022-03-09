@@ -1,4 +1,4 @@
-Welcome this is official wiki for CensorReloaded
+# Welcome this is official wiki for CensorReloaded
 
 Download: [Current version](https://github.com/EncryptSL/CountryBlocker/releases)
 Permissions: [Permissions for Admins & Operators]
